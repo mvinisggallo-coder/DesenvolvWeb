@@ -1,0 +1,41 @@
+h1{
+    color: rgb(255, 255, 255);
+    font-family: arial;
+    font-size: 50px;
+}
+
+
+
+p{
+    color: rebeccapurple;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 20px;
+    
+
+}
+
+body{
+    background-color: rgb(4, 1, 17);
+}
+#t2{
+    color: white;
+    font-family: verdana;
+    font-size: medium;
+}
+table {
+    /* comentário */
+    font-family: verdana;
+    border-collapse: collapse; /*Une as bordas das células*/
+    width: 100%;
+
+}
+ /* Estilização do cabeçalho da tabela */
+th{
+    background-color: rgba(9, 9, 108, 0.636);  /* Cor de Fundo azul */
+    color:azure;  /* Cor do texto branca*/
+    text-align: center;  /* A linha o texto no centro */
+    border: 1px solid #f1ecec;/* Borda de 1 pixel */
+}
+tr:hover{
+    background-color: #ddd;
+}
