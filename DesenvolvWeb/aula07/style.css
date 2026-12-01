@@ -47,9 +47,53 @@ section{
 section article p{
     padding: 5px 0;
 }
+/*##### RODAPÉ #####*/
 footer{
     padding: 30px;
     text-align: center;
     color:#FFF;
     background-color: #333;
+}
+/*##### LISTA DE CUIDADOS #####*/
+.lista {
+    padding: 0 0 0 40px;
+}
+li::maker{
+    font-weight: bold;
+}
+/* ###### PRODUTOS ########*/
+.produto{
+    border: 1px solid #000;
+    border-radius: 5px;
+    padding: 10px;
+    margin: 10px 0;
+}
+.produto{
+    color: #0E6856;
+}
+.produto{
+    margin: 5px 0;
+}
+.preco{
+    color: coral;
+    font-weight: bold;
+}
+/* ###### CONTATO ####### */
+label {
+    color: #0E6856;
+    font-weight: bold;
+
+}
+input[type="text"], input[type="email"], textarea {
+    width: 100%;
+    margin-bottom: 10px;
+    padding: 5px;
+    border: 1px solid #CCC;
+}
+input[type="submit"]{
+    background-color: coral;
+    color:#FFF;
+    border: none;
+    padding: 8px 16px;
+    cursor: pointer;
 }
